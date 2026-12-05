@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>TEC.OpenApi</RootNamespace>
+    <Description>Integração com OpenAPI nativo e Scalar para ASP.NET Core: metadados, JWT Bearer/OpenID Connect, erros application/problem+json e headers If-Match, Idempotency-Key e ETag.</Description>
+    <PackageTags>openapi;scalar;swagger;documentation;aspnetcore;jwt;problem-details;tec</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Scalar.AspNetCore" />
+  </ItemGroup>
+
+</Project>
