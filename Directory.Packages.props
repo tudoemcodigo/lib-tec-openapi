@@ -11,8 +11,8 @@
 
   <!-- Terceiros -->
   <ItemGroup>
-    <PackageVersion Include="Scalar.AspNetCore" Version="2.20.0" />
-    <PackageVersion Include="TUnit" Version="1.83.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="2.21.0" />
+    <PackageVersion Include="TUnit" Version="1.87.12" />
   </ItemGroup>
 
   <!-- Pacotes do ASP.NET Core acompanham a versão do framework (net10.0) -->
